@@ -1,0 +1,33 @@
+/* GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #020b20;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+section {
+  padding: 80px 6%;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+h2 i {
+  color: #08aaff;
+  margin-right: 10px;
+}
+
+@media (max-width: 550px) {
+  section {
+    padding: 80px 5%;
+  }
+}
